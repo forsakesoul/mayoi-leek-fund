@@ -1,0 +1,24 @@
+{
+  "name": "leek-fund",
+  "displayName": "Leek Fund",
+  "version": "0.1.0",
+  "description": "A stock watchlist for A-shares, Hong Kong and US markets",
+  "author": "forsakesoul",
+  "mayoi": ">=0.23.12",
+  "main": "main.ts",
+  "activation": ["onStartup"],
+  "contributes": {
+    "commands": [
+      { "id": "leek-fund.add", "title": "Watchlist: Add", "title:zh-Hans": "自选：添加" },
+      { "id": "leek-fund.remove", "title": "Watchlist: Remove", "title:zh-Hans": "自选：删除" },
+      { "id": "leek-fund.refresh", "title": "Watchlist: Refresh", "title:zh-Hans": "自选：刷新" },
+      { "id": "leek-fund.toggle", "title": "Watchlist: Show or Hide", "title:zh-Hans": "自选：显示或隐藏" }
+    ],
+    "views": [{ "id": "leek-fund.stocks", "title": "Watchlist", "title:zh-Hans": "自选", "icon": "list" }],
+    "statusItems": [{ "id": "leek-fund.status", "align": "right" }],
+    "settings": {
+      "interval": { "type": "number", "default": 5, "description": "Seconds between updates, at least 3" },
+      "statusBarCount": { "type": "number", "default": 1, "description": "How many entries the status bar shows, 0 for none" }
+    }
+  }
+}
